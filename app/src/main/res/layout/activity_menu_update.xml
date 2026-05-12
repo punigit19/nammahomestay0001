@@ -1,0 +1,31 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Today's Special Menu"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="20dp"/>
+
+    <EditText
+        android:id="@+id/etMenuDetails"
+        android:layout_width="match_parent"
+        android:layout_height="150dp"
+        android:hint="Example: Ragi Mudde, Bas Saaru, Organic Ghee..."
+        android:gravity="top"
+        android:padding="10dp"
+        android:layout_marginBottom="20dp"
+        android:background="@android:drawable/editbox_background"/>
+
+    <Button
+        android:id="@+id/btnSaveMenu"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Update Now"  />
+</LinearLayout>
